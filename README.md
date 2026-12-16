@@ -2,7 +2,7 @@
 
 Flash sale backend: products, reservations, checkout and payments.
 
-API: LIVE_URL/api
+API: https://d3raejeleado0m.cloudfront.net/api
 
 Run: npm install && node src/server.js
 
